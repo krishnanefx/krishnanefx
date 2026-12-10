@@ -18,7 +18,9 @@ I'm studying for an MEng in Robotics & AI at UCL, between London and Singapore. 
 - **What I built:** Python blocks in a note share one live kernel, like a notebook, with breakpoints, stepping and a variables view. MATLAB runs in your own installation; C, C++, Swift and others run as one-off programs.
 - **Evidence:** [listed in the community directory](https://community.obsidian.md/plugins/tahoe-run), version 1.7.1. Tested on macOS. Python on iPhone and iPad is in beta and so far tested only in Obsidian's mobile mode on a Mac.
 
-Part of a family I built for my own vault, all in the directory: [Tahoe Code](https://community.obsidian.md/plugins/tahoe-code) (an IDE inside code blocks), [Math](https://community.obsidian.md/plugins/tahoe-math) (answers as you type), [Organize](https://community.obsidian.md/plugins/tahoe-organize), [Intelligence](https://community.obsidian.md/plugins/tahoe-intelligence) and the [Tahoe theme](https://community.obsidian.md/themes/tahoe). How they're built: [write-ups on the Tahoe site](https://krishnanefx.github.io/tahoe/). Together, the theme and seven plugins have 1,800+ downloads ([live counts](https://krishnanefx.github.io/tahoe/)).
+Part of a family I built for my own vault, all in the directory: [Tahoe Code](https://community.obsidian.md/plugins/tahoe-code) (an IDE inside code blocks), [Math](https://community.obsidian.md/plugins/tahoe-math) (answers as you type), [Organize](https://community.obsidian.md/plugins/tahoe-organize), [Intelligence](https://community.obsidian.md/plugins/tahoe-intelligence), [Glass](https://community.obsidian.md/plugins/tahoe-glass), [OCR](https://community.obsidian.md/plugins/tahoe-ocr), [Pinyin](https://community.obsidian.md/plugins/tahoe-pinyin) and the [Tahoe theme](https://community.obsidian.md/themes/tahoe). How they're built: [write-ups on the Tahoe site](https://krishnanefx.github.io/tahoe/).
+
+Downloads from Obsidian's directory, as of 10 Dec 2026 ([live counts](https://krishnanefx.github.io/tahoe/)): Math 506, Run 478, Intelligence 428, Organize 422, Code 371, Glass 358, OCR 290, Pinyin 110. That's 2,963 across the eight plugins. Obsidian doesn't count theme downloads.
 
 ### Lector · a speed reader that respects punctuation
 
@@ -35,6 +37,7 @@ Part of a family I built for my own vault, all in the directory: [Tahoe Code](ht
 
 | Project | Status | What it is |
 |---|---|---|
+| [Reality Check](https://github.com/krishnanefx/reality-check-hack-2026) | Hackathon (AI Engine, London, Nov 2026) · team of four · 1st in the simulation round, 2nd in the real-robot final | A policy that uses cameras to control a UR12e robot arm: scored in simulation first, then run on the real arm. |
 | [Project Orchid](https://github.com/krishnanefx/project-orchid) | Prototype · [site](https://project-orchid.vercel.app) | UKSSC's platform for UK-based Singaporean students: society membership, events, forums and reimbursements. Next.js and Supabase. |
 | [Robotics Challenge](https://github.com/krishnanefx/Robotics_challenge) | Coursework (UCL COMP0204, Group 6) · placed 4th of 14 teams | Arduino GIGA robot: line following, RFID seed planting and MQTT messaging with the game server. |
 | [BlastOFF! 2026](https://github.com/krishnanefx/blastoff-2026) | [Live](https://blastoff2026.com) | Landing page for UKSSC's careers fair. |
